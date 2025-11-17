@@ -1,0 +1,65 @@
+/* src/pages/ProdutoPage.css (ADICIONAR NO FINAL) */
+
+.form-container {
+    background: #fdfdfd;
+    border: 1px solid #eee;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.form-container h3 {
+    margin-top: 0;
+}
+
+.form-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-row input {
+    flex: 1; /* Faz os inputs dividirem o espaço */
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.btn-salvar {
+    background-color: #5cb85c; /* Verde */
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.btn-cancelar {
+    background-color: #777; /* Cinza */
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 2rem 0;
+}
+
+/* Ajuste na mensagem de erro geral */
+.error-message {
+    color: #d9534f;
+    margin-bottom: 1rem;
+}

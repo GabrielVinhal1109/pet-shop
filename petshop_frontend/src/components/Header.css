@@ -1,0 +1,16 @@
+/* src/components/Header.css */
+
+.main-header {
+    width: 100%;
+    background-color: #333; /* Cor escura principal */
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box; /* Garante que o padding não quebre o layout */
+    text-align: center;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
